@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Novena de Santa Rita - Mensagem Especial</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #8B4789 0%, #D4A5A5 50%, #F5E6D3 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 30px 80px rgba(139, 71, 137, 0.3);
+            padding: 40px 25px;
+            max-width: 650px;
+            text-align: center;
+            animation: slideUp 0.9s ease-out;
+            border: 3px solid #D4A5A5;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 60px 45px;
+                border-radius: 25px;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .topo {
+            margin-bottom: 30px;
+        }
+
+        .flor-decorativa {
+            font-size: 50px;
+            margin-bottom: 15px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .titulo-santa {
+            font-size: 20px;
+            color: #8B4789;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .linha-decorativa {
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, #8B4789, #D4A5A5, #8B4789);
+            margin: 0 auto 20px;
+        }
+
+        .nome-pessoa {
+            font-size: 24px;
+            color: #8B4789;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(139, 71, 137, 0.1);
+        }
+
+        @media (min-width: 768px) {
+            .nome-pessoa {
+                font-size: 32px;
+            }
+        }
+
+        .subtitulo {
+            font-size: 16px;
+            color: #D4A5A5;
+            margin-bottom: 25px;
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        @media (min-width: 768px) {
+            .subtitulo {
+                font-size: 18px;
+                margin-bottom: 35px;
+            }
+        }
+
+        .mensagem-box {
+            background: linear-gradient(135deg, #FBF8F3 0%, #F5E6D3 100%);
+            padding: 25px 20px;
+            border-radius: 15px;
+            border-left: 6px solid #8B4789;
+            border-right: 6px solid #D4A5A5;
+            margin-bottom: 25px;
+            margin-top: 30px;
+            box-shadow: 0 4px 15px rgba(139, 71, 137, 0.1);
+        }
+
+        @media (min-width: 768px) {
+            .mensagem-box {
+                padding: 35px;
+                margin-bottom: 30px;
+                margin-top: 40px;
+            }
+        }
+
+        .mensagem-texto {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #4a4a4a;
+            margin-bottom: 20px;
+            font-weight: 500;
+            text-align: justify;
+        }
+
+        .primeira-frase {
+            text-align: justify;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        @media (min-width: 768px) {
+            .mensagem-texto {
+                font-size: 17px;
+                line-height: 1.9;
+            }
+        }
+
+        .santa-rita-info {
+            font-size: 14px;
+            color: #8B4789;
+            font-style: italic;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #D4A5A5;
+        }
+
+        .assinatura {
+            margin-top: 30px;
+            padding: 20px;
+            background: #F5E6D3;
+            border-radius: 10px;
+        }
+
+        .nome-assinante {
+            font-size: 16px;
+            color: #8B4789;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .data-novena {
+            font-size: 12px;
+            color: #999;
+            margin-top: 15px;
+        }
+
+        .secao-musica {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 2px solid #D4A5A5;
+        }
+
+        .musica-titulo {
+            font-size: 14px;
+            color: #8B4789;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 350px;
+            height: 45px;
+            margin-top: 12px;
+            background: linear-gradient(135deg, #F5E6D3, #FBF8F3);
+            border-radius: 8px;
+        }
+
+        .rodape {
+            font-size: 13px;
+            color: #999;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        .symbols {
+            margin-top: 25px;
+            font-size: 18px;
+            letter-spacing: 15px;
+            color: #D4A5A5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- TOPO COM DECORAÇÃO -->
+        <div class="topo">
+            <div class="flor-decorativa">🌹</div>
+            <div class="titulo-santa">Novena de Santa Rita de Cássia</div>
+            <div class="linha-decorativa"></div>
+        </div>
+
+        <!-- NOME PERSONALIZADO -->
+        <div class="nome-pessoa">Manaaaaa 🥰</div>
+        <div class="subtitulo">Uma mensagem especial para você</div>
+
+        <!-- INSTRUÇÃO PARA TOCAR MÚSICA -->
+        <div style="background: #FBF8F3; padding: 15px 20px; border-radius: 12px; margin-bottom: 25px; border-left: 5px solid #D4A5A5;">
+            <p style="color: #8B4789; font-size: 14px; font-weight: 600; margin-bottom: 10px;">🎵 Aumenta o som e clica no play abaixo para ouvir a música enquanto lê</p>
+        </div>
+
+        <!-- SEÇÃO DE MÚSICA (MOVIDA PARA CIMA) -->
+        <div class="secao-musica" style="margin-top: 0; padding-top: 0; border-top: none; margin-bottom: 35px;">
+            <div class="musica-titulo">Cheiro de Rosas - Padre Rodrigo Natal</div>
+            <audio id="player" controls style="width: 100%; max-width: 350px; height: 45px; margin-top: 12px; background: linear-gradient(135deg, #F5E6D3, #FBF8F3); border-radius: 8px;">
+                <source src="https://www.dropbox.com/scl/fi/womf0i5xp3cbr5cgvejk1/Padre-Rodrigo-Natal-Cheiro-de-Rosas-Clipe-Oficial-Padre-Rodrigo-Natal-youtube.mp3?rlkey=oc1vxqyzizvef998uzpx0r8dx&dl=1" type="audio/mpeg">
+                Seu navegador não suporta o elemento de áudio.
+            </audio>
+        </div>
+
+        <!-- MENSAGEM PRINCIPAL -->
+        <div class="mensagem-box">
+            <div class="mensagem-texto">
+                <div class="primeira-frase">Débora, algumas pessoas entram na nossa vida por uma circunstância, mas acabam permanecendo por aquilo que constroem dentro dela.</div>
+<br>
+A nossa história começou através do trabalho, você foi minha chefe, me ajudou tantas vezes profissionalmente, me avisou sobre oportunidades, me incentivou a me inscrever, me mostrou caminhos. Mas, com o tempo, o que nasceu ali ultrapassou completamente a relação profissional. Hoje, você é uma amiga que eu quero levar para a vida.<br><br>
+Você sempre foi uma mulher que admirei muito. Uma mulher de fé, de personalidade forte, que se posiciona, que sabe o que quer e que não se deixa vencer facilmente pelos desafios. Você tem uma capacidade enorme de se reinventar. Quando não sabe alguma coisa, vai atrás, aprende, se adapta e resolve. E talvez uma das coisas que mais admiro em você seja justamente essa força de continuar caminhando mesmo quando o caminho não é fácil.<br><br>
+Eu sei que você passou por momentos que poderiam ter feito você desacreditar, desistir ou simplesmente perder a esperança. E, ainda assim, mesmo quando você estava fragilizada, triste ou desmotivada, muitas vezes você não deixou que isso chegasse até mim. Quando eu precisei de você, você estava lá. Você me apoiou, me orientou e me ajudou, mesmo quando talvez também precisasse de alguém que fizesse o mesmo por você.<br><br>
+E é por isso que escolhi você para essa novena. Porque sei o tamanho da sua fé e sei o quanto Deus ocupa um lugar importante na sua vida.<br><br>
+Quero que essa novena seja também um momento seu. Um momento para colocar diante de Deus os seus sonhos, os seus desejos, aquilo que você ainda espera viver e até aquilo que talvez você nem consiga explicar em palavras. Que Ele continue fortalecendo sua fé, renovando suas forças e abrindo caminhos para que você possa viver tudo aquilo que merece.<br><br>
+Eu torço muito para que a vida seja generosa com você. Que você tenha paz, saúde, amor, felicidade e muitos motivos para sorrir.<br><br>
+E, acima de tudo, espero que a nossa amizade continue atravessando os anos. Que ainda tenhamos muitas videochamadas, muitas conversas, muitas risadas e muitos momentos para guardar. Quero que a gente ainda viva muitas coisas boas juntas e que, um dia, quando estivermos bem velhinhas, possamos olhar para trás e lembrar, com carinho e felicidade tudo o que vivemos.
+            </div>
+            <div class="santa-rita-info">
+                ✨ "Santa Rita, intercessora dos impossíveis, abençoe Débora com sua graça infinita." ✨
+            </div>
+        </div>
+
+        <!-- ASSINATURA -->
+        <div class="assinatura">
+            <p style="color: #8B4789; font-weight: 600;">Com muito amor e carinho,</p>
+            <div class="nome-assinante">Luana O. de Araújo ❤️ 😌</div>
+        </div>
+
+        <!-- SÍMBOLOS RELIGIOSOS -->
+        <div class="symbols">🙏 ✨ 🌹</div>
+
+        <!-- RODAPÉ -->
+        <div class="rodape">
+            Compartilhe a bênção! Passe esta novena adiante. 🙏
+        </div>
+    </div>
+</body>
+</html>
